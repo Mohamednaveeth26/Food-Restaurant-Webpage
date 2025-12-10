@@ -1,0 +1,387 @@
+/* /* ===========================
+   AURORA BISTRO - FINAL CSS
+   FIXED RESERVATION OVERLAP
+============================= */
+/* GLOBAL */
+:root{
+--primary:#e11d48;
+--accent:#f97316;
+--dark:#020617;
+--dark2:#0f172a;
+--light:#e5e7eb;
+--muted:#94a3b8;
+}
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0
+}
+
+body
+{
+font-family:Poppins,sans-serif;
+background:var(--dark2);
+color:var(--light);
+scroll-behavior:smooth;
+padding-top:74px;
+}
+.text-muted
+{
+    color:#f97316!important;
+}
+/* NAV */
+.main-navbar
+{
+background:rgba(15,23,42,.9);
+backdrop-filter:blur(18px);
+animation:fadeDown .7s ease-out;
+border-bottom:1px solid rgba(148,163,184,.25);
+}
+.navbar-brand
+{
+    color:var(--primary)!important;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+.navbar-brand span
+{
+    color:var(--light);
+}
+.nav-link
+{
+    /* color:var(--light)!important; */
+    font-size:13.6px;
+    text-transform:uppercase;
+    font-weight:500;
+    margin-left:8px;
+    position:relative;
+    letter-spacing:.1em;
+}
+
+/* HERO */
+.hero-carousel .carousel-item
+{
+    height:calc(100vh - 74px);
+}
+.hero-carousel .carousel-item img
+{
+    width:100%;height:100%;object-fit:cover;filter:brightness(.3);
+}
+.hero-overlay-gradient
+{
+    position:absolute;
+    inset:0;
+    background-image: url(./restaurant-interior.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.hero-content
+{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    width:80%;
+}
+.hero-title
+{
+    font-size:clamp(38.4px,4vw,57.6px);
+    font-weight:800;
+    line-height:1.05;
+}
+.hero-title span
+{
+    background:linear-gradient(90deg,#fb7185,#f97316);
+    -webkit-background-clip:text;
+    color:transparent
+}
+.hero-text
+{
+    max-width:460px;
+    margin:16px auto;
+    color:aliceblue;
+}
+
+/* SECTION */
+.section-padding
+{
+    padding:90px 0;
+}
+.section-title
+{
+    font-size:35.2px;
+    font-weight:700;
+    text-align:center;
+    margin-bottom:6.4px;
+    text-transform:uppercase;
+    letter-spacing:.07em;
+    background:linear-gradient(90deg,#fb7185,#f97316);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+.section-subtitle
+{
+    text-align:center;
+    color:var(--muted);
+    max-width:660px;
+    margin:0 auto 48px;
+}
+
+/* CARDS */
+.feature-card,.menu-card,.contact-card,.form-card,.stat-card
+{
+    background:rgba(15,23,42,.96);
+    border:1px solid rgba(148,163,184,.28);
+    border-radius:18px;
+    padding:20px;
+    transition:.3s;
+}
+.feature-card:hover,/* Premium Hover Scale Animation for Menu Items */
+.menu-card 
+{
+    transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+}
+
+.menu-card img
+{
+    transition: transform .35s ease;
+}
+
+/* Hover effect */
+.menu-card:hover 
+{
+    transform: scale(1.05);
+    border-color: var(--primary);
+    box-shadow: 0 18px 45px rgba(248, 113, 113, 0.35);
+}
+
+.menu-card:hover img
+ {
+    transform: scale(1.08);
+}
+
+
+/* MENU */
+.menu-card img
+{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:14px;
+    margin-bottom:10px;
+}
+.menu-title
+{
+    font-size:16px;
+    font-weight:600;
+}
+.menu-price
+{
+    font-weight:700;
+    color:var(--primary)
+}
+
+/* ABOUT */
+.stat-number
+{
+    font-size:25.6px;
+    font-weight:700;
+    color:var(--accent)
+}
+
+/* GALLERY */
+.gallery-item
+{
+    overflow:hidden;
+    position:relative;
+    border-radius:18px
+}
+.gallery-item img
+{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+    transition:.4s;
+}
+.gallery-item:hover img
+{
+    transform:scale(1.06)
+}
+
+/* FORM */
+.form-control,.form-select
+{
+background:white;
+border:none;
+/* color:#fff; */
+border-radius:10px;
+font-size:14.4px;
+}
+.form-control:focus,.form-select:focus
+{
+/* background:rgba(15,23,42,1); */
+color:#f97316;
+box-shadow:0 0 0 2px rgba(248,113,113,.6);
+}
+.form-label
+{
+    color:#f97316 !important;
+}
+/* BUTTON */
+.btn-brand
+{
+background:linear-gradient(90deg,#fb7185,#f97316);
+border:none;
+border-radius:50px;
+padding:10px 24px;
+font-weight:600;
+color:#000;
+}
+.btn-outline-brand
+{
+    background:linear-gradient(90deg,#fb7185,#f97316);
+    border:none;
+    border-radius:50px;
+    padding:10px 24px;
+    font-weight:600;
+    color:#000;
+}
+/* FOOTER */
+footer
+{
+border-top:1px solid rgba(148,163,184,.3);
+background:var(--dark);
+padding:24px 0;
+text-align:center;
+font-size:13.6px;
+}
+.menu:hover{
+    color:#f97316;
+
+}
+.about:hover{
+    color:#f97316;
+
+}
+.gallery:hover{
+    color:#f97316;
+
+}
+.reservation:hover{
+    color:#f97316;
+}
+.contact:hover{
+    color:#f97316;
+}
+
+
+/* ✨ ANIMATIONS */
+@keyframes fadeUp
+{
+    0%
+    {
+    opacity:0;transform:translateY(30px)
+}
+100%
+{
+    opacity:1;transform:translateY(0)}
+}
+@keyframes fadeDown
+{
+    0%
+    {
+        opacity:0;transform:translateY(-30px)
+    }
+    100%
+    {opacity:1;transform:translateY(0)
+    
+    }
+
+}
+.animate-up
+{
+    animation:fadeUp .8s ease forwards;opacity:0;
+}
+.animate-zoom
+{
+    animation:zoomIn .8s ease forwards;opacity:0;
+}
+.fa-brands{
+    color:white;
+    padding:10px;
+    font-size:30px;
+
+}
+.fa-brands:hover{
+    color:#f97316;
+}
+.third{
+    margin:auto;
+
+}
+.third a{
+    padding-bottom:5px;
+   
+}
+.home:hover {
+    color:#f97316
+}
+@keyframes zoomIn
+{
+    0%
+    {
+        opacity:0;transform:scale(.9)
+    }
+    100%
+    {
+        opacity:1;transform:scale(1)
+    }
+}
+
+/* 🔥 FIXED SPACING — KEY FIX */
+#reservation
+{
+padding-bottom:140px; /* Important fix */
+}
+.subNav a::after{
+      content:"";
+    height:0%;
+    width:100%;
+    background-color:#f97316;
+    position:absolute;
+    top:0px;
+    right:0px;
+    transition: all 1s;
+   display:inline-block;
+   z-index:-1;
+
+} 
+.subNav a::before{
+    content:"";
+    height:0%;
+    width:100%;
+    background-color:#f97316;
+    position:absolute;
+    left:0px;
+    bottom:0px;
+    transition: all 1s;
+    z-index:-1;
+}
+.subNav a:hover::before, .subNav a:hover::after{
+    /* background-color:brown; */
+ width:100%;
+ height:50%;
+
+}
+/* RESPONSIVE FIX */
+@media(max-width:768px)
+{
+#reservation
+{
+    padding-bottom:220px;
+}
+}
+ */

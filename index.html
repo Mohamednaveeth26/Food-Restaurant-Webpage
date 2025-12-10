@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEAVEN - Modern Dining</title>
+
+    <!-- BOOTSTRAP & ICONS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- GOOGLE FONT -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top main-navbar">
+    <div class="container">
+        <a class="navbar-brand" href="#home">HEAVEN <span>FOODS</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse subNav" id="mainNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                <li class="nav-item"><a class="nav-link home " href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link menu" href="#menu">Menu</a></li>
+                <li class="nav-item"><a class="nav-link about" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link gallery" href="#gallery">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link reservation" href="#reservation">Reservation</a></li>
+                <li class="nav-item"><a class="nav-link contact" href="#contact">Contact</a></li>
+                <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+                    <a href="#reservation" class="btn btn-brand btn-sm px-3">Book Table</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HOME / HERO -->
+<div id="home"></div>
+<div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="images/hero1.jpg" alt="Fine dining ambience">
+        </div>
+        <div class="carousel-item">
+            <img src="." alt="Signature dishes">
+        </div>
+        <div class="carousel-item">
+            <img src="images/hero3.jpg" alt="Gourmet experience">
+        </div>
+
+        <div class="hero-overlay-gradient"></div>
+        <div class="hero-content">
+            <div class="hero-inner">
+                <div class="hero-kicker">MODERN AND PREMIUM DINING</div>
+                <h1 class="hero-title">
+                    Crafted Plates, <span>Curated Moments.</span>
+                </h1>
+                <p class="hero-text">
+                    Experience a seasonal tasting menu inspired by global flavours, fire-kissed grills,
+                    and artfully plated dishes in the heart of the city.
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                    <a href="#reservation" class="btn btn-brand">Reserve a table</a>
+                    <a href="#menu" class="btn btn-outline-brand">View the menu</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<!-- FEATURES (still part of HOME) -->
+<section class="section-padding">
+    <div class="container">
+        <h2 class="section-title text-gradient">Why dine with HEAVEN FOODS?</h2>
+        <p class="section-subtitle">
+            A contemporary kitchen where premium ingredients, live-fire cooking and warm hospitality
+            come together for an unforgettable evening.
+        </p>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="feature-card animate-up">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-fire-flame-curved"></i>
+                    </div>
+                    <h5>Open Flame Kitchen</h5>
+                    <p class="mb-0">
+                        Signature steaks, seafood and vegetables are cooked over open fire for deep and perfect taste.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="feature-card animate-up delay-2">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <h5>Seasonal Ingredients</h5>
+                    <p class="mb-0">
+                        We work closely with local farms and artisans to source the freshest produce
+                        and ethically raised meats every week.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="feature-card animate-up delay-3">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-chess-board"></i>
+                    </div>
+                    <h5>Sports Arena</h5>
+                    <p class="mb-0">
+                        Experience dining with a sporty twist — our exclusive indoor sports arena adds energy and excitement to every meal
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MENU SECTION -->
+<section id="menu" class="section-padding">
+    <div class="container">
+        <h2 class="section-title text-gradient">The HEAVEN FOODS Menu</h2>
+        <p class="section-subtitle">
+            Designed as a journey across small plates, wood-fired mains and indulgent desserts.
+            Vegetarian & vegan options available on request.
+        </p>
+
+        <!-- SMALL PLATES -->
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4 class="mb-0">Small Plates</h4>
+            <span class="badge bg-dark border border-secondary">For sharing</span>
+        </div>
+        <div class="row g-4 mb-4">
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom">
+                    <img src="./photo-1539735257177-0d3949225f96.avif" alt="Garlic Aioli Chicken Wings + Glazed Yams">
+                    <div class="menu-card-body">
+                        <div class="menu-title">Garlic Chicken Wings </div>
+                        <div class="menu-meta">olive oil · Garlic</div>
+                        <div class="menu-price">RS.790</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom delay-2">
+                    <img src="./max-griss-xVgE_mCA8fk-unsplash.jpg" alt="Charred Corn Ribs">
+                    <div class="menu-card-body">
+                        <div class="menu-title">Potato Soup</div>
+                        <div class="menu-meta">Potato</div>
+                        <div class="menu-price">RS.640</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom delay-2">
+                    <img src="./nick-kimel-VWxrYBvjroQ-unsplash.jpg" alt="Charred Corn Ribs">
+                    <div class="menu-card-body">
+                        <div class="menu-title">Fried Eggs</div>
+                        <div class="menu-meta">Eggs · meals</div>
+                        <div class="menu-price">RS.640</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom delay-2">
+                    <img src="./victoria-shes-90Z4qIxWc8Y-unsplash.jpg" alt="Charred Corn Ribs">
+                    <div class="menu-card-body">
+                        <div class="menu-title">Vegetables soup</div>
+                        <div class="menu-meta">Vegetables</div>
+                        <div class="menu-price">RS.640</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom delay-2">
+                    <img src="./photo-1539136788836-5699e78bfc75.avif" alt="Charred Corn Ribs">
+                    <div class="menu-card-body">
+                        <div class="menu-title">Healthy salmon</div>
+                        <div class="menu-meta">broccoli · lime</div>
+                        <div class="menu-price">RS.640</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom delay-3">
+                    <img src="./photo-1511994714008-b6d68a8b32a2.avif" alt="Crispy Calamari">
+                    <div class="menu-card-body">
+                        <div class="menu-title">Asparagus Salad</div>
+                        <div class="menu-meta">lemon · olive oil</div>
+                        <div class="menu-price">RS.850</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MAINS -->
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4 class="mb-0">Main-Dishes</h4>
+            <span class="badge bg-dark border border-secondary">Served after 7:00 PM</span>
+        </div>
+        <div class="row g-4 mb-4">
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom">
+                    <img src="./photo-1512621776951-a57141f2eefd.avif" alt="Smoked Lamb Chops">
+                    <div class="menu-card-body">
+                        <div class="menu-title">Vegan salad bowl</div>
+                        <div class="menu-meta">Vegetables</div>
+                        <div class="menu-price">RS.2,150</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom">
+                    <img src="./shreyak-singh-0j4bisyPo3M-unsplash.jpg" alt="Smoked Lamb Chops">
+                    <div class="menu-card-body">
+                        <div class="menu-title">Biriyani</div>
+                        <div class="menu-meta">Meat</div>
+                        <div class="menu-price">RS.1500</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom">
+                    <img src="./khloe-arledge-ND3edEmzcdQ-unsplash.jpg" alt="Smoked Lamb Chops">
+                    <div class="menu-card-body">
+                        <div class="menu-title">Fish Curry</div>
+                        <div class="menu-meta">Fish</div>
+                        <div class="menu-price">RS.2,150</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom">
+                    <img src="./ben-lei-flFd8L7_B3g-unsplash.jpg" alt="Smoked Lamb Chops">
+                    <div class="menu-card-body">
+                        <div class="menu-title">Pasta</div>
+                        <div class="menu-meta">Meat · garlic</div>
+                        <div class="menu-price">RS.850</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom delay-2">
+                    <img src="./photo-1568901346375-23c9450c58cd.avif" alt="Aurora Burger">
+                    <div class="menu-card-body">
+                        <div class="menu-title">SPECIAL Burger</div>
+                        <div class="menu-meta">Meat· Vegetables</div>
+                        <div class="menu-price">RS.980</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom delay-3">
+                    <img src="./photo-1604382354936-07c5d9983bd3.avif" alt="Pumpkin Gnocchi">
+                    <div class="menu-card-body">
+                        <div class="menu-title"> Pizza</div>
+                        <div class="menu-meta">Meat ·flour</div>
+                        <div class="menu-price">RS.999</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DESSERTS -->
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4 class="mb-0">Desserts</h4>
+            <span class="badge bg-dark border border-secondary">House-made</span>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom">
+                    <img src="./premium_photo-1667546202654-e7574a20872c.avif" alt="Baked Cheesecake">
+                    <div class="menu-card-body">
+                        <div class="menu-title"> Cheese Cake</div>
+                        <div class="menu-meta">Cheese · Fruits</div>
+                        <div class="menu-price">RS.720</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom delay-2">
+                    <img src="./photo-1587314168485-3236d6710814.avif" alt="Strawberry Crepes">
+                    <div class="menu-card-body">
+                        <div class="menu-title">Strawberry Crepes</div>
+                        <div class="menu-meta">Strawberry · cream </div>
+                        <div class="menu-price">RS.780</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom delay-2">
+                    <img src="./cristina-matos-albers-Ltv7a5m8i4c-unsplash.jpg" alt="Strawberry Crepes">
+                    <div class="menu-card-body">
+                        <div class="menu-title">Lemon Cupcake</div>
+                        <div class="menu-meta">Lemon juice · flour </div>
+                        <div class="menu-price">RS.100</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom delay-2">
+                    <img src="./kobby-mendez-q54Oxq44MZs-unsplash.jpg" alt="Strawberry Crepes">
+                    <div class="menu-card-body">
+                        <div class="menu-title">Doughnuts</div>
+                        <div class="menu-meta">flour · Milk </div>
+                        <div class="menu-price">RS.280</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom delay-2">
+                    <img src="./joseph-gonzalez-zcUgjyqEwe8-unsplash.jpg" alt="Strawberry Crepes">
+                    <div class="menu-card-body">
+                        <div class="menu-title">French toast</div>
+                        <div class="menu-meta">Bread · Milk </div>
+                        <div class="menu-price">RS.180</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="menu-card animate-zoom delay-3">
+                    <img src="./photo-1624353365286-3f8d62daad51.avif" alt="Seasonal Fruit Tart">
+                    <div class="menu-card-body">
+                        <div class="menu-title">Brownie </div>
+                        <div class="menu-meta">Pastry cream </div>
+                        <div class="menu-price">RS.690</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="section-padding">
+    <div class="container">
+        <div class="row g-4 align-items-center">
+            <div class="col-md-6">
+                <span class="highlight-pill animate-up">
+                    <i class="fa-solid fa-star"></i> EST. 2019 · HEAVEN FOODS
+                </span>
+                <h2 class="mt-3 mb-3">A modern kitchen with a soul.</h2>
+                <p class="text-muted">
+                    Heaven Foods was born from a simple idea: to reimagine classic comfort food through the lens of
+                    open-fire cooking, seasonal ingredients and playful plating. Our chefs and bartenders work
+                    together like a band, composing each service as a performance.
+                </p>
+                <p class="text-muted">
+                    Every plate that leaves the pass has been touched by hands that care deeply about craft –
+                    from our baker’s morning sourdough to the final shard of chocolate on your dessert.
+                </p>
+                <div class="row g-3 mt-2">
+                    <div class="col-4">
+                        <div class="stat-card text-center animate-zoom">
+                            <div class="stat-number text-gradient">40+</div>
+                            <div class="stat-label">Seating Capacity</div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="stat-card text-center animate-zoom delay-2">
+                            <div class="stat-number text-gradient">15+</div>
+                            <div class="stat-label">Chef Team</div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="stat-card text-center animate-zoom delay-3">
+                            <div class="stat-number text-gradient">250+</div>
+                            <div class="stat-label">5★ Reviews</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="gallery-item animate-right">
+                    <img src="./premium_photo-1661883237884-263e8de8869b.avif" alt="Aurora interior">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h5>Designed for conversation.</h5>
+                            <p class="mb-0 text-muted">
+                                Warm lighting, tactile materials and intimate seating create a space where
+                                food and stories flow together.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-3 text-muted small">
+                    Open kitchen · Chef’s counter · Private dining room for up to 10 guests.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section id="gallery" class="section-padding">
+    <div class="container">
+        <h2 class="section-title text-gradient">Inside HEAVEN FOODS</h2>
+        <p class="section-subtitle">
+            A glimpse into our dining room, plates and people. Each visit feels like a
+            different chapter in the same story.
+        </p>
+
+        <div class="row g-4">
+            <div class="col-md-4 col-sm-6">
+                <div class="gallery-item animate-up">
+                    <img src="./84813a0d-80ee-4009-8b84-31c97280b3e8.png" alt="Interior view 1">
+                    <div class="gallery-overlay">
+                        <h6>Chef’s Counter</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <div class="gallery-item animate-up delay-2">
+                    <img src="./f407906e-db21-444c-9158-64c91315dd33.png" alt="Interior view 2">
+                    <div class="gallery-overlay">
+                        <h6>Dining Room</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <div class="gallery-item animate-up delay-3">
+                    <img src="./mario-raj-n1z3gc9gJ8I-unsplash.jpg" alt="Signature dish">
+                    <div class="gallery-overlay">
+                        <h6>Signature Plate</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <div class="gallery-item animate-up">
+                    <img src="./peiwen-he-NvtGlAXRZbI-unsplash.jpg" alt="Sports arena">
+                    <div class="gallery-overlay">
+                        <h6>Sports Arena</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <div class="gallery-item animate-up delay-2">
+                    <img src="./buddy-an-BFzKKpNFoAM-unsplash.jpg" alt="Dessert plating">
+                    <div class="gallery-overlay">
+                        <h6>Dessert Pass</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <div class="gallery-item animate-up delay-3">
+                    <img src="premium_photo-1661879028525-978a222c0cc8.avif" alt="Outdoor seating">
+                    <div class="gallery-overlay">
+                        <h6>Outdoor Seating</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- RESERVATION SECTION -->
+<section id="reservation" class="section-padding">
+    <div class="container">
+        <h2 class="section-title text-gradient">Reserve a table</h2>
+        <p class="section-subtitle">
+            Complete the form and our team will confirm your reservation by phone or email.
+            For same–day bookings after 5 PM, we recommend calling the restaurant.
+        </p>
+
+        <div class="row g-4">
+            <div class="col-lg-7">
+                <div class="form-card animate-left">
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" class="form-control" required placeholder="Your name">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" required placeholder="you@example.com">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Phone</label>
+                                <input type="tel" class="form-control" required placeholder="+91 34565 43210">
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label">Date</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label">Time</label>
+                                <input type="time" class="form-control" required>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label">Guests</label>
+                                <select class="form-select">
+                                    <option>2 guests</option>
+                                    <option>3 guests</option>
+                                    <option>4 guests</option>
+                                    <option>5 guests</option>
+                                    <option>6 guests</option>
+                                    <option>7+ (add note)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-8">
+                                <label class="form-label">Occasion (optional)</label>
+                                <input type="text" class="form-control" placeholder="Birthday, anniversary, business, etc.">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Special Requests</label>
+                                <textarea class="form-control" rows="3" placeholder="Allergies, seating preferences, dietary requirements..."></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-brand w-100">Submit reservation</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="contact-card mb-3 animate-right">
+                    <h5 class="mb-2">Service Hours</h5>
+                    <p class="mb-1"><strong>Dinner:</strong> 6:30 PM – 11:00 PM (Tue–Sun)</p>
+                    <p class="mb-1"><strong>Brunch:</strong> 11:30 AM – 3:30 PM (Sun)</p>
+                    <p class="mb-0 text-muted small">
+                        Closed on Mondays · Last seating 10:15 PM
+                    </p>
+                </div>
+                <div class="contact-card animate-right">
+                    <h5 class="mb-2">Reservation Guidelines</h5>
+                    <ul class="text-muted small mb-0">
+                        <li>We hold tables for 15 minutes past the reserved time.</li>
+                        <li>For groups of 8 or more, a set menu may apply.</li>
+                        <li>Please inform us of any allergies in advance.</li>
+                        <li>Outdoor seating is subject to weather conditions.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section-padding">
+    <div class="container">
+        <h2 class="section-title text-gradient">Visit & connect</h2>
+        <p class="section-subtitle">
+            Questions about private dining, events or collaborations? Drop us a message and our
+            guest relations team will be in touch.
+        </p>
+
+        <div class="row g-4">
+            <div class="col-lg-5">
+                <div class="contact-card animate-left">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <h5>Address</h5>
+                    <p class="mb-2 text-muted">
+                        3rd Floor, Horizon Plaza,<br>
+                        Velacherry, Chennai - 560001
+                    </p>
+
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <h5>Reservations & Enquiries</h5>
+                    <p class="mb-2 text-muted">
+                        +91 3456789000<br>
+                        order@heavenfoods.in
+                    </p>
+
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h5>Opening Hours</h5>
+                    <p class="mb-0 text-muted small">
+                        Tuesday – Sunday: 6:30 PM – 11:00 PM<br>
+                        Sunday Brunch: 11:30 AM – 3:30 PM<br>
+                        Monday: Closed
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="form-card animate-right">
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Name</label>
+                                <input type="text" class="form-control" required placeholder="Your name">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" required placeholder="you@example.com">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Phone</label>
+                                <input type="tel" class="form-control" placeholder="+91 98xxxxxx">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Topic</label>
+                                <select class="form-select">
+                                    <option>General enquiry</option>
+                                    <option>Private dining / event</option>
+                                    <option>Collaboration</option>
+                                    <option>Feedback</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Message</label>
+                                <textarea class="form-control" rows="4" required placeholder="How can we help?"></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button class="btn btn-brand w-100" type="submit">Send message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container d-flex flex-column flex-md-row justify-content-around align-items-center gap-3">
+
+        <div>
+            <div class="footer-brand">HEAVEN FOODS</div>
+            <div class="text-muted">© 2025 HEAVEN FOODS. All rights reserved.</div>
+        </div>
+        <div class="third ">
+                <a class="nav-link active home " href="#home"> > HOME</a></li>
+                <a class="nav-link menu" href="#menu">> MENU</a>
+                <a class="nav-link about" href="#about">> ABOUT</a>
+                <a class="nav-link gallery" href="#gallery">> GALLERY</a>
+                <a class="nav-link reservation" href="#reservation">> RESERVATION</a>
+                <a class="nav-link contact" href="#contact">> CONTACT</a>
+        </div>
+        <div class="footer-social">
+            <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://x.com/"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+    </div>
+</footer>
+
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
